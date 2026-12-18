@@ -3,6 +3,12 @@ import { defineAppliances } from "@/lib/appliances/types";
 export default defineAppliances("fnord", [
     {
         type: "switch",
+        topic: "licht/fnord/mitte",
+        label: "Mitte",
+        tags: ["tab/normal"],
+    },
+    {
+        type: "switch",
         topic: "licht/fnord/links",
         label: "Links",
         tags: ["tab/normal"],
